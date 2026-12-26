@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EVENTORA | Future Tech Summit 2030</title>
+<meta name="description" content="Future Tech Summit 2030 by EVENTORA, organized by SHYAM. Student demo website.">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="loader" aria-hidden="true">EVENTORA</div>
+<a class="skip" href="#register">Skip to registration</a>
+<nav aria-label="Main">
+  <a class="logo" href="#top">EVENTORA</a>
+  <button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+  <ul id="links">
+    <li><a href="#about">About</a></li><li><a href="#workshops">Workshops</a></li><li><a href="#schedule">Schedule</a></li><li><a href="#speakers">Speakers</a></li><li><a href="#contact">Contact</a></li><li><a href="#register">Register</a></li>
+  </ul>
+</nav>
+<main id="top">
+<header class="hero">
+  <div>
+    <p class="brandline">Future Tech Summit 2030. Where Ideas Meet Innovation.</p>
+    <h1>THE FUTURE STARTS HERE.</h1>
+    <p>Explore. Innovate. Build.</p>
+    <p class="demo">Demo date: 14–15 February 2030. Demo venue: Innovation Hall, Kolkata. Not yet confirmed.</p>
+    <a class="btn ghost" href="#about">Explore Event</a> <a class="btn" href="#register">Register Now</a>
+  </div>
+  <div class="scene" aria-hidden="true"><div class="ring"></div><div class="ring two"></div><div class="cube"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+  <a class="scroll" href="#about">Scroll</a>
+</header>
+
+<section id="about" class="reveal">
+  <h2>About the event</h2>
+  <p class="lead">Future Tech Summit 2030 is a technology conference concept for students, developers, designers and tech enthusiasts.</p>
+  <div class="organizer">
+    <img src="organizer.jpg" alt="SHYAM, event organizer" width="160" height="213" loading="lazy">
+    <p><strong>Organized by SHYAM</strong><br>Questions? <a href="mailto:edunexhubwb@gmail.com">edunexhubwb@gmail.com</a></p>
+  </div>
+  <h3>Why attend?</h3>
+  <div class="grid">
+    <article class="card"><h4>Learn by building</h4><p>Hands-on sessions that end with something you made.</p></article>
+    <article class="card"><h4>Meet your peers</h4><p>Find teammates who share your interests.</p></article>
+    <article class="card"><h4>See what's next</h4><p>Explore ideas in AI, the web and security.</p></article>
+  </div>
+  <h3>Event highlights</h3>
+  <ul class="chips"><li>Project showcase</li><li>Mini hackathon</li><li>Design critique</li><li>Open networking</li></ul>
+</section>
+
+<section id="workshops" class="reveal">
+  <h2>Workshops</h2>
+  <div class="grid">
+    <article class="card shop"><div class="art" aria-hidden="true">&lt;/&gt;</div><h3>Web Development</h3><p>Build and publish a responsive site.</p><p class="tags">HTML, CSS, JavaScript</p><button class="btn pick" data-w="Web Development" aria-label="Select Web Development workshop">Select Workshop</button></article>
+    <article class="card shop"><div class="art" aria-hidden="true">✦</div><h3>Artificial Intelligence</h3><p>Train and test a small model.</p><p class="tags">Python, data, ML</p><button class="btn pick" data-w="Artificial Intelligence" aria-label="Select Artificial Intelligence workshop">Select Workshop</button></article>
+    <article class="card shop"><div class="art" aria-hidden="true">⛨</div><h3>Cyber Security</h3><p>Spot common risks and defend against them.</p><p class="tags">Networks, web safety</p><button class="btn pick" data-w="Cyber Security" aria-label="Select Cyber Security workshop">Select Workshop</button></article>
+  </div>
+</section>
+
+<section id="schedule" class="reveal">
+  <h2>Schedule</h2><p class="demo">Demo schedule, subject to confirmation.</p>
+  <ol class="time"><li><b>09:30</b> Check-in and welcome</li><li><b>10:30</b> Opening keynote</li><li><b>12:00</b> Workshops</li><li><b>15:00</b> Project showcase</li><li><b>17:00</b> Networking and close</li></ol>
+</section>
+
+<section id="speakers" class="reveal">
+  <h2>Featured speakers</h2><p class="demo">Fictional demo profiles. No speakers are confirmed.</p>
+  <div class="grid">
+    <article class="card"><div class="avatar" aria-hidden="true">A</div><h3>Demo Speaker A</h3><p>Fictional front-end engineer. Topic: the next web.</p></article>
+    <article class="card"><div class="avatar" aria-hidden="true">B</div><h3>Demo Speaker B</h3><p>Fictional AI researcher. Topic: useful, honest AI.</p></article>
+    <article class="card"><div class="avatar" aria-hidden="true">C</div><h3>Demo Speaker C</h3><p>Fictional security analyst. Topic: staying safe online.</p></article>
+  </div>
+</section>
+
+<section id="register">
+  <h2>Register</h2>
+  <form id="form" novalidate>
+    <p id="stepText">Step 1 of 4</p>
+    <progress id="bar" max="4" value="1" aria-labelledby="stepText"></progress>
+    <fieldset class="step"><legend tabindex="-1">Personal information</legend>
+      <label for="name">Full name</label><input id="name" name="name" autocomplete="name" required aria-describedby="name-error"><p class="error" id="name-error"></p>
+      <label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error"><p class="error" id="email-error"></p>
+      <label for="phone">Phone number (10 digits)</label><input id="phone" name="phone" type="tel" inputmode="numeric" required aria-describedby="phone-error"><p class="error" id="phone-error"></p>
+    </fieldset>
+    <fieldset class="step" hidden><legend tabindex="-1">Academic information</legend>
+      <label for="year">Year of study</label><select id="year" name="year" required aria-describedby="year-error"><option value="">Select year</option><option>1st Year</option><option>2nd Year</option><option>3rd Year</option><option>4th Year</option></select><p class="error" id="year-error"></p>
+      <label for="college">College name</label><input id="college" name="college" required aria-describedby="college-error"><p class="error" id="college-error"></p>
+    </fieldset>
+    <fieldset class="step" hidden aria-describedby="workshop-error"><legend tabindex="-1">Workshop selection</legend>
+      <label class="opt"><input type="radio" name="workshop" value="Web Development" required aria-describedby="workshop-error"> Web Development</label>
+      <label class="opt"><input type="radio" name="workshop" value="Artificial Intelligence" aria-describedby="workshop-error"> Artificial Intelligence</label>
+      <label class="opt"><input type="radio" name="workshop" value="Cyber Security" aria-describedby="workshop-error"> Cyber Security</label>
+      <p class="error" id="workshop-error"></p>
+    </fieldset>
+    <fieldset class="step" hidden><legend tabindex="-1">Confirmation</legend>
+      <dl id="summary"></dl>
+      <label class="opt"><input type="checkbox" name="terms" required aria-describedby="terms-note terms-error"> I accept the terms and conditions</label>
+      <p id="terms-note">This is a demo. Your details stay in this browser page and are not sent or stored.</p>
+      <p class="error" id="terms-error"></p>
+    </fieldset>
+    <div class="actions"><button type="button" id="prev" class="btn ghost" hidden>Previous</button><button type="submit" id="next" class="btn">Next</button></div>
+  </form>
+  <div id="done" hidden>
+    <h3 id="doneTitle" tabindex="-1">✓ Registration successful</h3>
+    <article id="ticket"><div><p class="logo">EVENTORA</p><p>Future Tech Summit 2030 (demo ticket)</p><dl id="ticketData"></dl><p>Organized by SHYAM<br>edunexhubwb@gmail.com</p></div><figure><div id="qr" aria-hidden="true"></div><figcaption>Demo pattern, not scannable</figcaption></figure></article>
+    <button class="btn" id="print">Download / Print Ticket</button> <button class="btn ghost" id="again">New registration</button>
+  </div>
+  <p id="status" class="sr" role="status" aria-live="polite"></p>
+</section>
+
+<section id="contact" class="reveal">
+  <h2>Contact</h2><p>For event questions, write to the organizing team.</p>
+  <a class="btn" href="mailto:edunexhubwb@gmail.com">Email edunexhubwb@gmail.com</a>
+</section>
+</main>
+<footer><p class="logo">EVENTORA</p><p>Where Ideas Meet Innovation.</p><p>Organized by SHYAM. <a href="mailto:edunexhubwb@gmail.com">edunexhubwb@gmail.com</a></p><p>Demo website. Dates, venue, schedule and speakers are not confirmed.</p></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
